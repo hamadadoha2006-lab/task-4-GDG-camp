@@ -1,0 +1,314 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #000000;
+    color: #ffffff;
+}
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+header {
+    position: absolute; 
+    top: 0;
+    right: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 50px;
+    z-index: 10;
+    background-color: transparent; 
+}
+.logo {
+    font-size: 4em;
+    font-weight: 700;
+    font-family:"Caveat", serif;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+}
+nav ul li a {
+    color: #cccccc;
+    text-decoration: none;
+    margin-left: 40px; 
+    font-size: 0.9em;
+    transition: color 0.3s;
+    position: relative;
+}
+nav ul li a:hover {
+    color: #a040a0;
+}
+nav ul li a::before {
+    content: "";
+    position: absolute;
+    display: none;
+    bottom: -5px; 
+    right: 0; 
+    width: 100%;
+    height: 2px; 
+    background-color: white;
+}
+nav ul li a:hover::before {
+    display: block;
+}
+.hero-section {
+    height: 100vh;
+    position: relative; 
+    background-image:url("../images/background.png"); 
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 7em;
+    font-weight: 700;
+    color:#ffffff;
+    text-transform: uppercase;
+    line-height: 1.1;
+    margin-top: 50px; 
+    letter-spacing: 2px;
+}
+.hero-section h1 span{
+    font-family: "Caveat", cursive;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+.two {
+    background-color: black;
+    padding: 10px 0;
+    border-top: 5px solid #000000; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.section-card {
+    display: flex;
+    width: 60%;
+    background-color:#F9E4E3;
+    border-radius: 5px;
+}
+.card-image{
+    width: 50%;
+    height: 100%;
+}
+.card-image img {
+    width: 100%;
+    display: block;
+}
+.card-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.card-content h3 {
+    color: #a040a0;
+    margin-bottom: 30px;
+    font-weight: 400;
+    position: relative;
+    font-size: 35px;
+}
+.card-content h3::before{
+    content: "";
+    position: absolute;
+    bottom: -3px;
+    left: 130px;
+    width: 50%;
+    height: 5px;
+    border-radius: 5px;
+    background-color:#a040a0; ;
+}
+.card-content p{
+    width: 375px;
+    color: #000000;
+}
+.current-price {
+    margin: 15px 0;
+    font-size: 1.2em;
+    font-weight: 700;
+    color:  #a040a0;
+}
+.card-content a{
+    padding: 5px 20px;
+    background-color: #a040a0;
+    color: white;
+    border-radius: 15px;
+    text-decoration: none;
+    transition: background-color .5s;
+}
+.card-content a:hover{
+    background-color: #000000;
+}
+.services-info {
+    width:40% ;
+    text-align: center;
+    margin-left: 50px;
+}
+.services-info h3 {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.services-info p{
+    margin-bottom: 20px;
+    color: #7d337d;
+}
+.services-info p.one{
+    color: #333;
+}
+.delivery-icons .icon {
+    font-size: 2em;
+    color:white;
+    margin-right: 20px;
+}
+.delivery-icons .icon i{
+    transition: color .5s;
+}
+.delivery-icons .icon i:hover{
+    color: #a040a0;
+}
+.daily-offer {
+    padding: 40px 0;
+}
+.daily-offer h2 {
+    font-size: 1.5em;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 0 50px;
+}
+.product-item {
+    text-align: center;
+    padding-bottom: 20px;
+}
+.product-image{
+    position: relative;
+    overflow: hidden;
+    border-radius: 50px;
+}
+.product-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.product-image .layer{
+    position: absolute;
+    z-index: 20;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 50px;
+    padding-top: 50px;
+    transform: translateY(100%);
+    transition: transform .5s;
+}
+.product-image .layer h3{
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+.product-image:hover .layer{
+    transform: translateY(0);
+}
+.product-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.price-info {
+    margin: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 75%;
+}
+.current-price-small {
+    font-weight: 700;
+    margin-left: 10px;
+}
+.old-price-small {
+    text-decoration: line-through;
+    color: #888;
+}
+.product-details a{
+    padding: 5px 20px;
+    background-color: #a040a0;
+    color: white;
+    border-radius: 15px;
+    text-decoration: none;
+    transition: background-color .5s, color .5s;
+}
+.product-details a:hover{
+    background-color:white;
+    color:  #a040a0;
+}
+.three{
+    background-image: url("../images/lizzie-BqYoSL76lGo-unsplash\ 2.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    height: 50vh;
+}
+
+footer {
+    background-color: #000000;
+    border-top: 1px solid #333;
+    padding-top: 50px;
+}
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding-bottom: 40px;
+}
+.footer-col h4 {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+    color: var(--light-text);
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.footer-col ul {
+    list-style: none;
+}
+.footer-col ul li a {
+    color: #999;
+    text-decoration: none;
+    font-size: 0.9em;
+    transition: color 0.3s;
+    line-height: 2;
+}
+.footer-col ul li a:hover {
+    color:#a040a0;
+}
+.social-links {
+    text-align: center;
+    padding: 20px 0;
+    border-top: 1px solid #333;
+}
+.social-links a {
+    color: #fff;
+    font-size: 1.6em;
+    margin: 0 10px;
+    text-decoration: none;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+}
+.social-links a:hover {
+    opacity: 1;
+    color:#a040a0;
+}
